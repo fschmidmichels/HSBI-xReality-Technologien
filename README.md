@@ -21,7 +21,7 @@ Vor Beginn des Semesters richten Sie Unity Hub, Unity Engine und eine IDE ein un
 | [Woche 4](Woche_4/Woche_4.md) | Aufgabe aus Woche 3 besprechen (Punktezählung, Rückholung), Unity mit KI: Copilot, Unity- und Meta-MCP-Server, Szene mit KI gestalten | – | [Stand Woche 4](https://github.com/fschmidmichels/HSBI-xReality-Technologien-Unity/tree/1966ca31a9d72a2fdf9f1781643a9e24cea52046) |
 | [Woche 5](Woche_5/Woche_5.md) | KI-Szenen vorstellen, Feedback-Inventur, räumliches Audio für Pins und Kugel, Haptik beim Greifen, räumliches UI mit Poke-Neustart, A/B-Vergleich | [Ergebnisse Woche 5](Woche_5/Woche_5_Ergebnisse.md) | [Stand Woche 5](https://github.com/fschmidmichels/HSBI-xReality-Technologien-Unity/tree/168fb3aafeb2017e3ef6ab08a7e79ec99b186d7e) |
 | [Woche 6](Woche_6/Woche_6.md) | Animiertes Neuaufstellen der Pins und Rückholen der Kugel mit kinematischen Rigidbodies, Performance auf der Quest 3 messen und optimieren, Bowling als MR-Variante mit Passthrough | – | – |
-| [Woche 7](Woche_7/Woche_7.md) | Rückblick MR-Bowling, formativen Nutzertest vorbereiten, gegenseitige Tests mit lautem Denken und Beobachtungsprotokoll, Befunde priorisieren, Projektstand und Umfangsabstimmung im Gruppenprojekt | – | – |
+| [Woche 7](Woche_7/Woche_7.md) | Rückblick MR-Bowling, formativen Nutzertest vorbereiten, gegenseitige Tests mit lautem Denken und Beobachtungsprotokoll, Befunde priorisieren, Projektstand und Umfangsabstimmung im Gruppenprojekt | [Ergebnisse Woche 7](Woche_7/Woche_7_Ergebnisse.md) | – |
 
 ## Musterlösung
 
