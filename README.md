@@ -22,6 +22,9 @@ Vor Beginn des Semesters richten Sie Unity Hub, Unity Engine und eine IDE ein un
 | [Woche 5](Woche_5/Woche_5.md) | KI-Szenen vorstellen, Feedback-Inventur, räumliches Audio für Pins und Kugel, Haptik beim Greifen, räumliches UI mit Poke-Neustart, A/B-Vergleich | [Ergebnisse Woche 5](Woche_5/Woche_5_Ergebnisse.md) | [Stand Woche 5](https://github.com/fschmidmichels/HSBI-xReality-Technologien-Unity/tree/168fb3aafeb2017e3ef6ab08a7e79ec99b186d7e) |
 | [Woche 6](Woche_6/Woche_6.md) | Animiertes Neuaufstellen der Pins und Rückholen der Kugel mit kinematischen Rigidbodies, Performance auf der Quest 3 messen und optimieren, Bowling als MR-Variante mit Passthrough | – | – |
 | [Woche 7](Woche_7/Woche_7.md) | Rückblick MR-Bowling, formativen Nutzertest vorbereiten, gegenseitige Tests mit lautem Denken und Beobachtungsprotokoll, Befunde priorisieren, Projektstand und Umfangsabstimmung im Gruppenprojekt | [Ergebnisse Woche 7](Woche_7/Woche_7_Ergebnisse.md) | – |
+| [Woche 8](Woche_8/Woche_8.md) | Betreute Projektarbeit: spielbarer Kern, technisches Risiko prüfen, Testbuild auf der Quest 3, Projektakte fortschreiben | – | – |
+| [Woche 9](Woche_9/Woche_9.md) | Betreute Projektarbeit: Stabilisieren, Nutzertest-Befunde umsetzen, Performance und Komfort prüfen, Dokumentation und Beitragsnachweis, Präsentation vorbereiten | – | – |
+| [Woche 10](Woche_10/Woche_10.md) | Inoffizielle, unbenotete Projektpräsentation: Projekte vorstellen, gegenseitig im Headset ausprobieren, Feedback für die Endphase | – | – |
 
 ## Musterlösung
 
